@@ -304,7 +304,7 @@ ENV XDG_CONFIG_HOME=/tmp
 RUN chmod g=rwX /site /site/sh-admin-multiport-setup /site/sh-admin-subpath-access
 
 WORKDIR /site
-CMD ["node","/site/prod_run.mjs"]
+CMD ["node", "/site/prod_run.mjs"]
 
 EXPOSE 80
 EXPOSE 3100
